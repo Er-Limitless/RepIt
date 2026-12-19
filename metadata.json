@@ -1,0 +1,6 @@
+{
+  "name": "RepIt",
+  "description": "High-performance aesthetic workout tracker with progressive overload, lean bulk analytics, rest timers, and exercise telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

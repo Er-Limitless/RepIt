@@ -1,0 +1,58 @@
+# Compiled / generated Gradle & Android artifacts
+*.iml
+.gradle/
+.kotlin/
+build/
+/build
+app/build/
+**/build/
+.build-outputs/
+captures/
+/captures
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+output-metadata.json
+
+# Local environment & signing secrets (NEVER commit!)
+local.properties
+/local.properties
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+debug.keystore
+debug.keystore.base64
+my-upload-key.jks
+*serviceAccount*.json
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Optional: Uncomment if you prefer every contributor to supply their own google-services.json
+# google-services.json
+# app/google-services.json
+
+# IDE & OS files
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.navigation/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Google AI Studio internal artifacts & old chat attachments
+.aistudio/
+public/assets/aistudio/
